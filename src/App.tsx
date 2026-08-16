@@ -1,4 +1,5 @@
 import { Fragment } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Navigation } from '@/components/layout/Navigation';
 import { Footer } from '@/components/layout/Footer';
 import { AnimatedBackground, CustomCursor } from '@/components/ui';
@@ -22,6 +23,7 @@ export function App() {
       </main>
 
       <Footer />
+      <Analytics />
     </Fragment>
   );
 }
